@@ -1,16 +1,16 @@
-<img src="./art/studio.svg" width="100%" alt="Mohammad Junaid | Data Analyst | Tikamgarh, India | Available for work">
+<img src="studio.gif" width="100%" alt="Mohammad Junaid | Data Analyst | Tikamgarh, India | Available for work">
 
-<p align="center"><a href="https://mohammadjunaid-portfolio.vercel.app"><img src="./art/portfolio.svg" width="32%" alt="portfolio"></a> <a href="https://www.linkedin.com/in/mj-mohammad-junaid/"><img src="./art/linkedin.svg" width="32%" alt="linkedin"></a> <a href="mailto:mjmohammadjunaid10@gmail.com"><img src="./art/email.svg" width="32%" alt="email"></a></p>
+<p align="center"><a href="https://www.mohammadjunaid.in/"><img src="portfolio.png" width="32%" alt="portfolio"></a> <a href="https://www.linkedin.com/in/mj-mohammad-junaid/"><img src="linkedin.png" width="32%" alt="linkedin"></a> <a href="mailto:mjmohammadjunaid10@gmail.com"><img src="email.png" width="32%" alt="email"></a></p>
 
-<a href="https://github.com/mohammad-junaid786/E-Commerce-Sales-and-Customer-Analytics-Project"><img src="./art/retail.svg" width="100%" alt="E-commerce analytics | SQL  /  ONLINE RETAIL II | I traced returns and repeat purchases across over a million rows of retail data."></a>
+<a href="https://github.com/mohammad-junaid786/E-Commerce-Sales-and-Customer-Analytics-Project"><img src="retail.gif" width="100%" alt="E-commerce analytics | SQL  /  ONLINE RETAIL II | I traced returns and repeat purchases across over a million rows of retail data."></a>
 
-<a href="https://github.com/mohammad-junaid786/SQL-Data-Warehouse-Project"><img src="./art/warehouse.svg" width="100%" alt="SQL data warehouse | SQL SERVER  /  ETL | I combined CRM and ERP records in a star schema for sales, customer and product reports."></a>
+<a href="https://github.com/mohammad-junaid786/SQL-Data-Warehouse-Project"><img src="warehouse.gif" width="100%" alt="SQL data warehouse | SQL SERVER  /  ETL | I combined CRM and ERP records in a star schema for sales, customer and product reports."></a>
 
-<a href="https://github.com/mohammad-junaid786/gtm-os"><img src="./art/gtm.svg" width="100%" alt="GTM-OS | OPEN SOURCE  /  PRODUCT DESIGN | I built a workspace for planning growth experiments and designed its brand, interface and website."></a>
+<a href="https://github.com/mohammad-junaid786/gtm-os"><img src="gtm.gif" width="100%" alt="GTM-OS | OPEN SOURCE  /  PRODUCT DESIGN | I built a workspace for planning growth experiments and designed its brand, interface and website."></a>
 
-<a href="https://doi.org/10.55248/gengpi.6.0425.1647"><img src="./art/paper.svg" width="100%" alt="Published research | SPSS  /  SURVEY ANALYSIS | We studied what makes people book home services online using 100 survey responses."></a>
+<a href="https://doi.org/10.55248/gengpi.6.0425.1647"><img src="paper.gif" width="100%" alt="Published research | SPSS  /  SURVEY ANALYSIS | We studied what makes people book home services online using 100 survey responses."></a>
 
-<img src="./art/lab.svg" width="100%" alt="The Explorer Lab | I make short documentaries about science and technology.">
+<img src="lab.gif" width="100%" alt="The Explorer Lab | I make short documentaries about science and technology.">
 
 <details>
 <summary><b>Behind the numbers · How I count an order</b></summary>
